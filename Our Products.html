@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | L&T Depot Enterprises</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            position: relative;
+            background-image: url(background2.jpg);
+        }
+
+        
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 1rem 1rem;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem 4rem;
+        }
+
+    
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            justify-content: center;
+        }
+
+        .product-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            border: 3px solid white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            height: 350px; 
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: orange;
+        }
+
+        .product-info p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #ff5722;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .order-btn {
+            background: #ff5722;
+            color: white;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            font-size: 0.95rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            width: 100%;
+        }
+
+        .order-btn:hover {
+            background: #e64a19;
+        }
+
+    
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: background 0.3s ease;
+        }
+
+        .back-link:hover {
+            background: rgba(255, 255, 255, 0.35);
+        }
+
+       
+    </style>
+</head>
+<body>
+
+    
+   
+    
+    <div class="overlay"></div>
+
+    
+    <header>
+        <h1>Our Products</h1>
+        <p>L&T Depot Enterprises - Sodas, Beers, Water & Spirits</p>
+    </header>
+
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <img src="soda1.jpg" >
+                <div class="product-info">
+                    <h3>Coca Cola 500ml</h3>
+                    <p>Chilled soft drink</p>
+                    <span class="price">UGX 2,000</span>
+        
+                </div>
+            </div>
+
+           
+            <div class="product-card">
+                <img src="beer1.jpg">
+                <div class="product-info">
+                    <h3>Nile Special</h3>
+                    <p>Local lager beer 500ml</p>
+                    <span class="price">UGX 4,500</span>
+    
+                </div>
+            </div>
+
+           
+            <div class="product-card">
+                <img src="water1.jpg" alt="Rwenzori Water" onerror="this.src='https://via.placeholder.com/250x200?text=Rwenzori+Water'">
+                <div class="product-info">
+                    <h3>Rwenzori Water 1L</h3>
+                    <p>Pure mineral water</p>
+                    <span class="price">UGX 1,500</span>
+                
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <img src="spirit1.jpg" alt="Uganda Waragi" onerror="this.src='https://via.placeholder.com/250x200?text=Uganda+Waragi'">
+                <div class="product-info">
+                    <h3>Uganda Waragi 750ml</h3>
+                    <p>Premium local gin</p>
+                    <span class="price">UGX 28,000</span>
+                    
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <img src="soda2.jpg" alt="Fanta Orange" onerror="this.src='https://via.placeholder.com/250x200?text=Fanta+Orange'">
+                <div class="product-info">
+                    <h3>Fanta Orange 500ml</h3>
+                    <p>Orange flavored soda</p>
+                    <span class="price">UGX 2,000</span>
+                    
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <img src="beer2.jpg">
+                <div class="product-info">
+                    <h3>Club Pilsener</h3>
+                    <p>Crisp lager 500ml</p>
+                    <span class="price">UGX 4,500</span>
+                
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <img src="water2.jpg">
+                <div class="product-info">
+                    <h3>Nivana Water 500ml</h3>
+                    <p>Bottled drinking water</p>
+                    <span class="price">UGX 1,000</span>
+                    
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="spirit2.jpg">
+                <div class="product-info">
+                    <h3>Bond 7 Whiskey 750ml</h3>
+                    <p>Smooth blended whiskey</p>
+                    <span class="price">UGX 35,000</span>
+                    
+                </div>
+            </div>
+
+            
+            <div class="product-card">
+                <img src="soda3.jpg">
+                <div class="product-info">
+                    <h3>Sprite 500ml</h3>
+                    <p>Lemon-lime soda</p>
+                    <span class="price">UGX 2,000</span>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
